@@ -1,14 +1,7 @@
 {
- "mode": "btc",
- "finished_utc": "2026-12-01 16:17",
- "skipped": null,
- "alerts": [],
- "refresh": {
-  "EQQQ": "2026-11-30",
-  "QQQ": "2026-11-30",
-  "SOXX": "2026-11-30",
-  "UUP": "2026-11-30",
-  "BTC": "2026-11-30",
-  "GBPUSD": "2026-11-30"
- }
+ "mode": "preclose",
+ "finished_utc": "2026-12-02 13:04",
+ "skipped": "outside the pre-close window (London time 13:04)",
+ "alerts": null,
+ "refresh": {}
 }
