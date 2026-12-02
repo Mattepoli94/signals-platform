@@ -628,5 +628,27 @@
    "score": null,
    "seen": "2026-12-02 16:49 UTC"
   }
+ },
+ "2026-12-02": {
+  "fast": {
+   "level": "BUY 2",
+   "score": 6.0,
+   "seen": "2026-12-02 21:43 UTC"
+  },
+  "late": {
+   "level": "GREEN",
+   "score": 1.0,
+   "seen": "2026-12-02 21:43 UTC"
+  },
+  "ndx": {
+   "level": "IDLE",
+   "score": 0.0,
+   "seen": "2026-12-02 21:43 UTC"
+  },
+  "washout": {
+   "level": "IDLE",
+   "score": null,
+   "seen": "2026-12-02 21:43 UTC"
+  }
  }
 }
