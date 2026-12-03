@@ -655,5 +655,17 @@
    "score": null,
    "seen": "2026-12-02 21:43 UTC"
   }
+ },
+ "2026-12-03": {
+  "late": {
+   "level": "GREEN",
+   "score": 1.0,
+   "seen": "2026-12-03 21:00 UTC"
+  },
+  "washout": {
+   "level": "IDLE",
+   "score": null,
+   "seen": "2026-12-03 21:00 UTC"
+  }
  }
 }
