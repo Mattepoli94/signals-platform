@@ -39,7 +39,7 @@
       <a href="settings.html" class="">Settings</a>
       
     </nav>
-    <div class="cur">GBP/USD <b class="mono">1.2988</b></div>
+    <div class="cur">GBP/USD <b class="mono">1.3011</b></div>
   </div>
 </header>
 <div class="statusbar">
@@ -49,14 +49,14 @@
     
     <span class="feed" title="Invesco QQQ (Nasdaq-100, US) · expected 2026-12-04"><span class="dot ok"></span>QQQ <span class="mono">04 Dec</span></span>
     
-    <span class="feed" title="Bitcoin (spot, USD) · expected 2026-12-05"><span class="dot ok"></span>BTC <span class="mono">05 Dec</span></span>
+    <span class="feed" title="Bitcoin (spot, USD) · expected 2026-12-06"><span class="dot ok"></span>BTC <span class="mono">06 Dec</span></span>
     
     <span class="feed" title="GBP/USD · expected 2026-12-04"><span class="dot ok"></span>GBPUSD <span class="mono">04 Dec</span></span>
     
     
     <span class="feed"></span>
     <span class="sp"></span>
-    <span>Updated Sun 06 Dec 2026, 07:49</span>
+    <span>Updated Mon 07 Dec 2026, 08:35</span>
     <span style="display:flex;gap:8px">
     <button type="button" class="btn small primary" data-action="refresh">Refresh data</button>
     <a class="btn small" href="settings.html#data">Upload CSV</a></span>
@@ -86,7 +86,8 @@
   <div style="flex:1 1 420px;min-width:0">
     <div style="font-size:19px;font-weight:700">Trend zone reached (z -0.94). Waiting for QQQ to turn up: a US close above its 20-day average ($659.77). The next London close after that, half the cash goes into EQQQ.</div>
     <p class="small muted" style="margin:8px 0 0">Signal as of the 04 Dec 2026 close. Zones are checked at the US close (QQQ). A buy is placed in EQQQ at the next London close (order before 16:25 UK).</p>
-    
+    <p class="banner warn small" style="margin:10px 0 0">Live preview: WAIT — needs a QQQ close above $659.77
+</p>
   </div>
   <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 26px;font-size:13px;color:var(--muted)">
     <div>QQQ close (04 Dec)<div class="mono" style="font-size:18px;color:var(--ink);font-weight:600">$654.41</div></div>
@@ -163,7 +164,7 @@
   <input type="hidden" name="pot" value="qqq_value">
   <div class="inline" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end">
     <label class="f">Amount (£)<input class="amt" name="amount" type="number" min="1" step="0.01" required inputmode="decimal" placeholder="500"></label>
-    <label class="f">Date<input class="dt" name="date" type="date" value="2026-12-06" required></label>
+    <label class="f">Date<input class="dt" name="date" type="date" value="2026-12-07" required></label>
     <label class="f">Note<input name="note" type="text" maxlength="80" placeholder="optional" style="width:150px"></label>
     <button class="btn primary" type="submit">Add top-up</button>
   </div>
@@ -234,7 +235,7 @@
 </main>
 <footer><b>Poli's Hedge Fund</b> · platform v2.0.0 · live rules: Nasdaq trading v1.1, Value plan v1.2, BTC trend v2, Risk radar v1, Bottom signals v1.<br>Signals only: no orders are sent anywhere. Past and backtested results do not guarantee future results.</footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script>window.SIGNALS = {"generated": "2026-12-06 07:49", "repo": "Mattepoli94/signals-platform"};</script>
+<script>window.SIGNALS = {"generated": "2026-12-07 08:35", "repo": "Mattepoli94/signals-platform"};</script>
 <script src="static/app.js"></script>
 </body>
 </html>
