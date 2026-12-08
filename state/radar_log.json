@@ -723,5 +723,22 @@
    "score": 0.0,
    "seen": "2026-12-07 08:35 UTC"
   }
+ },
+ "2026-12-07": {
+  "btc": {
+   "level": "GREEN",
+   "score": 0.0,
+   "seen": "2026-12-08 05:30 UTC"
+  },
+  "fast": {
+   "level": "BUY 2",
+   "score": 4.0,
+   "seen": "2026-12-08 05:30 UTC"
+  },
+  "ndx": {
+   "level": "IDLE",
+   "score": 0.0,
+   "seen": "2026-12-08 05:30 UTC"
+  }
  }
 }
