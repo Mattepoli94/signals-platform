@@ -762,10 +762,20 @@
    "score": 4.0,
    "seen": "2026-12-09 02:13 UTC"
   },
+  "late": {
+   "level": "GREEN",
+   "score": 1.0,
+   "seen": "2026-12-09 05:51 UTC"
+  },
   "ndx": {
    "level": "IDLE",
    "score": 0.0,
    "seen": "2026-12-09 02:13 UTC"
+  },
+  "washout": {
+   "level": "IDLE",
+   "score": null,
+   "seen": "2026-12-09 05:51 UTC"
   }
  }
 }
