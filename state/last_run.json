@@ -1,10 +1,10 @@
 {
- "mode": "us",
- "finished_utc": "2026-12-15 16:02",
+ "mode": "btc",
+ "finished_utc": "2026-12-15 19:40",
  "skipped": null,
  "alerts": [],
  "refresh": {
-  "EQQQ": "2026-12-14",
+  "EQQQ": "2026-12-15",
   "QQQ": "2026-12-14",
   "SOXX": "2026-12-14",
   "UUP": "2026-12-14",
