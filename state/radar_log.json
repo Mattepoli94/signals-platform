@@ -899,5 +899,22 @@
    "score": null,
    "seen": "2026-12-15 15:27 UTC"
   }
+ },
+ "2026-12-15": {
+  "btc": {
+   "level": "GREEN",
+   "score": 0.0,
+   "seen": "2026-12-16 07:49 UTC"
+  },
+  "fast": {
+   "level": "IDLE",
+   "score": 3.0,
+   "seen": "2026-12-16 07:49 UTC"
+  },
+  "ndx": {
+   "level": "IDLE",
+   "score": 0.0,
+   "seen": "2026-12-16 07:49 UTC"
+  }
  }
 }
