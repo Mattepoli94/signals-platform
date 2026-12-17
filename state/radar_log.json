@@ -953,5 +953,17 @@
    "score": null,
    "seen": "2026-12-17 01:47 UTC"
   }
+ },
+ "2026-12-17": {
+  "fast": {
+   "level": "IDLE",
+   "score": 4.0,
+   "seen": "2026-12-17 21:37 UTC"
+  },
+  "ndx": {
+   "level": "IDLE",
+   "score": 0.0,
+   "seen": "2026-12-17 21:37 UTC"
+  }
  }
 }
