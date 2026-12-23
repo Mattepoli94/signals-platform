@@ -1,6 +1,6 @@
 {
  "mode": "close",
- "finished_utc": "2026-12-23 21:43",
+ "finished_utc": "2026-12-23 22:25",
  "skipped": null,
  "alerts": [],
  "refresh": {
@@ -9,6 +9,6 @@
   "SOXX": "2026-12-23",
   "UUP": "2026-12-23",
   "BTC": "2026-12-22",
-  "GBPUSD": "2026-12-22"
+  "GBPUSD": "2026-12-23"
  }
 }
