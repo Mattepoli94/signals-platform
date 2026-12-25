@@ -1104,15 +1104,30 @@
   }
  },
  "2026-12-24": {
+  "btc": {
+   "level": "GREEN",
+   "score": 0.0,
+   "seen": "2026-12-25 01:22 UTC"
+  },
   "fast": {
    "level": "IDLE",
    "score": 3.0,
    "seen": "2026-12-24 21:44 UTC"
   },
+  "late": {
+   "level": "GREEN",
+   "score": 1.0,
+   "seen": "2026-12-25 01:22 UTC"
+  },
   "ndx": {
    "level": "IDLE",
    "score": 0.0,
    "seen": "2026-12-24 21:44 UTC"
+  },
+  "washout": {
+   "level": "IDLE",
+   "score": null,
+   "seen": "2026-12-25 01:22 UTC"
   }
  }
 }
