@@ -1,7 +1,7 @@
 {
  "mode": "preclose",
- "finished_utc": "2026-12-25 20:30",
- "skipped": "outside the pre-close window (London time 20:30)",
+ "finished_utc": "2026-12-25 21:15",
+ "skipped": "outside the pre-close window (London time 21:15)",
  "alerts": null,
  "refresh": {}
 }
