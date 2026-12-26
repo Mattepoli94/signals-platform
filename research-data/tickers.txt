@@ -1,1 +1,1 @@
-BTC-USD ETH-USD
+BTC-USD URL:cm|https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur,PriceUSD&start_time=2026-10-01&frequency=1d&page_size=1000
