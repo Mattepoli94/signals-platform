@@ -374,6 +374,78 @@
   "system": "Nasdaq-100 regime system + dollar add-on",
   "units": 164.812237
  },
+ "qqq_trading-2026-12-31-EQQQ-BUY": {
+  "actual": {
+   "fee": 0.25,
+   "gbp": 502.49,
+   "pnl": null,
+   "price": 52702.0,
+   "units": 0.952983
+  },
+  "asset": "EQQQ",
+  "ccy": "GBX",
+  "date": "2026-12-31",
+  "decay_gbp": null,
+  "fill": null,
+  "first_seen": "2026-12-31 22:26 UTC",
+  "gbp": 502.49,
+  "id": "qqq_trading-2026-12-31-EQQQ-BUY",
+  "model": {
+   "fee": 0.25,
+   "gbp": 502.49,
+   "pnl": null,
+   "price": 52702.0,
+   "unit_gbp": 527.02,
+   "units": 0.952983
+  },
+  "needs_fill": true,
+  "pot": "qqq_trading",
+  "pot_name": "Nasdaq trading system (EQQQ ISA + USD Invest)",
+  "price": 52702.0,
+  "reason": "Dip entry 100% (above 200-day): 3 lower closes",
+  "side": "BUY",
+  "slip_pct": null,
+  "status": "confirmed",
+  "stop": 51120.94,
+  "system": "Nasdaq-100 regime system + dollar add-on",
+  "units": 0.952983
+ },
+ "qqq_trading-2026-12-31-USD-SELL": {
+  "actual": {
+   "fee": 0.38,
+   "gbp": 255.6,
+   "pnl": 10.97,
+   "price": 1.267716,
+   "units": 324.029498
+  },
+  "asset": "USD",
+  "ccy": "USDCASH",
+  "date": "2026-12-31",
+  "decay_gbp": null,
+  "fill": null,
+  "first_seen": "2026-12-31 22:26 UTC",
+  "gbp": 255.6,
+  "id": "qqq_trading-2026-12-31-USD-SELL",
+  "model": {
+   "fee": 0.38,
+   "gbp": 255.6,
+   "pnl": 10.97,
+   "price": 1.267716,
+   "unit_gbp": 0.78882,
+   "units": 324.029498
+  },
+  "needs_fill": true,
+  "pot": "qqq_trading",
+  "pot_name": "Nasdaq trading system (EQQQ ISA + USD Invest)",
+  "price": 1.267716,
+  "reason": "Dip entry 100% (above 200-day): 3 lower closes",
+  "side": "SELL",
+  "slip_pct": null,
+  "status": "confirmed",
+  "stop": null,
+  "system": "Nasdaq-100 regime system + dollar add-on",
+  "units": 324.029498
+ },
  "qqq_value-2026-11-06-EQQQ-BUY": {
   "actual": {
    "fee": 0.25,
